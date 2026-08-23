@@ -250,6 +250,4 @@ The complete analysis, visualizations, diagnostics, forecasting workflow, and in
 
 ## Author
 
-**Mohammad Hossein Habibi**
-
-Data Analyst | Python | SQL | Power BI | Time Series
+**Mohammad Habibi**
