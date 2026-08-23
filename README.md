@@ -17,6 +17,32 @@ The workflow emphasizes not only forecasting accuracy, but also:
 - leakage-free model evaluation
 - cautious interpretation of long-term forecasts
 
+## Visual Highlights
+
+### Monthly Consumption & Data Coverage
+
+Monthly electricity consumption with periods below 95% data coverage highlighted.
+
+![Monthly electricity consumption and data coverage](assets/monthly-data-coverage.png)
+
+### Seasonal Decomposition
+
+Additive decomposition of the monthly series into observed, trend, seasonal, and residual components.
+
+![Additive seasonal decomposition](assets/seasonal-decomposition.png)
+
+### Walk-Forward Forecast Evaluation
+
+Comparison of actual consumption, Prophet forecasts, and the seasonal-naive benchmark across 22 sequential forecast months.
+
+![Walk-forward forecast comparison](assets/walk-forward-comparison.png)
+
+### 24-Month Scenario Forecast
+
+Prophet scenario forecast from November 2010 through October 2012, including model-based prediction intervals.
+
+![24-month electricity consumption forecast](assets/24-month-forecast.png)
+
 ## Dataset
 
 The project uses the **Individual Household Electric Power Consumption** dataset from the UCI Machine Learning Repository.
