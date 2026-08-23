@@ -34,6 +34,20 @@ Official dataset source:
 
 https://archive.ics.uci.edu/dataset/235/individual+household+electric+power+consumption
 
+### Data Setup
+
+The raw dataset is not included in this repository due to its size.
+
+To run the notebook:
+
+1. Download the dataset from the official UCI source above.
+2. Extract `household_power_consumption.txt`.
+3. Place the file in the working directory used to run the notebook.
+
+The analysis reads the original semicolon-separated file directly:
+
+`household_power_consumption.txt`
+
 ## Target Variable
 
 `Global_active_power`
